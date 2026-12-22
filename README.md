@@ -18,3 +18,5 @@ This project was created to practice my HTML knowledge, particularly semantic el
 
 Status
 Beginner Project – In Progress
+
+CSS Styling soon.
